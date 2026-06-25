@@ -1,0 +1,15 @@
+body{margin:0;font-family:Arial,sans-serif;background:#111;color:#fff}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 8%;position:fixed;width:84%;background:rgba(17,17,17,.9)}
+.logo{font-weight:bold;font-size:28px}.logo span{color:#b07a3e}
+nav a{color:#fff;text-decoration:none;margin-left:20px}
+.hero{height:100vh;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.7)),url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=80') center/cover;display:flex;align-items:center}
+.overlay{max-width:700px;margin-left:8%}
+h1{font-size:64px;line-height:1.05}
+.btn{display:inline-block;background:#b07a3e;color:#fff;padding:14px 28px;text-decoration:none;border-radius:6px}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);background:#1b1b1b;padding:30px 8%;text-align:center;font-weight:bold}
+.content{padding:80px 8%}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;padding:40px 8%}
+.card{background:#222;padding:24px;border-radius:10px}
+.dark{background:#1b1b1b}
+footer{text-align:center;padding:30px;background:#000}
+@media(max-width:768px){header{flex-direction:column;width:100%}nav{margin-top:10px}h1{font-size:42px}.trust{grid-template-columns:1fr 1fr}}
